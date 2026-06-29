@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+
+# Runtime outputs
+SinglePredict_output/
+Predict_output/
+
+# Model weights & large binaries
+*.pt
+*.pth
+*.onnx
+*.ckpt
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
